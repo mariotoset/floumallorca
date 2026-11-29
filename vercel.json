@@ -24,7 +24,7 @@
     },
     {
       "source": "/calendario",
-      "destination": "https://www.google.com/calendar/render?action=TEMPLATE&text=%F0%9F%92%A5%20FLOU%20%C2%B7%20Ecstatic%20Dance%20Mallorca&dates=20261219/20261220&details=Programa%20y%20entradas%20pr%C3%B3ximamente.%0AM%C3%A1s%20info%3A%20https%3A%2F%2Fwww.floumallorca.com&location=TANA%20Mallorca%20BioHub%2C%20Carretera%20S%27Esglaieta%20Santa%20Maria%20km%201.3%2C%2007110%20Bu%C3%B1ola%2C%20Mallorca",
+      "destination": "https://www.google.com/calendar/render?action=TEMPLATE&text=%F0%9F%92%A5%20FLOU%20%C2%B7%20Ecstatic%20Dance%20Mallorca&dates=20261219T093000Z/20261219T183000Z&details=Artista%20invitado%3A%20Eber%20%28%40ebermunoz_%29%0ASiempre%20en%20el%20FLOU%3A%20DJ%20Cactus%20y%20Carlos%20Marc%C3%BAs%0AEntradas%3A%20https%3A//brainpas.com/flou/flou%0AM%C3%A1s%20info%3A%20https%3A//www.floumallorca.com&location=TANA%20Mallorca%20BioHub%2C%20Carretera%20S%27Esglaieta%20Santa%20Maria%20km%201.3%2C%2007110%20Bu%C3%B1ola%2C%20Mallorca",
       "permanent": false
     }
   ],
