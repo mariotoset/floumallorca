@@ -36,16 +36,17 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219@floumallorca.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261108T190000Z
 DTSTART:20261219T093000Z
 DTEND:20261219T183000Z
 SUMMARY:💥 FLOU · Ecstatic Dance Mallorca
 LOCATION:TANA Mallorca BioHub\, Carretera S'Esglaieta Santa Maria km 1.3\, 
  07110 Buñola\, Mallorca
-DESCRIPTION:Artista invitado: Eber (@ebermunoz_ https://www.instagram.com/e
- bermunoz_/)\n10:30 – 19:30. Entradas: https://brainpas.com/flou/flou\nM
- ás info: https://www.floumallorca.com
+DESCRIPTION:Mañana: Ecstatic Dance con DJ Cactus (@mariotoset)\nTarde: Ecs
+ tatic Dance con Eber (@ebermunoz_)\nTarde: Carlos Marcús y Jesús Jota\nE
+ ntradas: https://brainpas.com/flou/flou\nMás info: https://www.floumallor
+ ca.com
 URL:https://www.floumallorca.com
 STATUS:CONFIRMED
 TRANSP:OPAQUE
