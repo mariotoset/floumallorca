@@ -53,15 +53,15 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101@floumallorca.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261108T190000Z
-DTSTART:20270101T093000Z
+DTSTART:20270101T100000Z
 DTEND:20270101T183000Z
 SUMMARY:💥 FLOU · Ecstatic Dance Mallorca
 LOCATION:TANA Mallorca BioHub\, Carretera S'Esglaieta Santa Maria km 1.3\, 
  07110 Buñola\, Mallorca
 DESCRIPTION:Artista invitado: DJ Gnomius (@subagh13 https://www.instagram.c
- om/subagh13/)\n10:30 – 19:30\nPrograma y entradas próximamente.\nMás i
+ om/subagh13/)\n11:00 – 19:30\nPrograma y entradas próximamente.\nMás i
  nfo: https://www.floumallorca.com
 URL:https://www.floumallorca.com
 STATUS:CONFIRMED
