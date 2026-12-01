@@ -14,75 +14,53 @@
 <meta property="og:title" content="FLOU · Ecstatic Dance Mallorca">
 <meta property="og:description" content="Grupo de WhatsApp, web, ubicación y entradas.">
 <meta property="og:image" content="https://www.floumallorca.com/assets/og-flou.jpg">
+<meta name="theme-color" content="#17100A">
 <link rel="icon" href="../assets/logo-flou.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --cream: #fdf3e2; --terracota: #e8703c; --terracota-dark: #c8582a;
-    --gold: #f2a93e; --coral: #ef8267; --bark: #4a3020; --warm-white: #fffaf0;
-    --text-dark: #43291a; --text-mid: #8a6650; --teal-deep: #1f6f63; --teal-night: #123f39;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    font-family: 'DM Sans', sans-serif; color: var(--warm-white); line-height: 1.5; min-height: 100vh;
-    background: linear-gradient(180deg, var(--teal-night) 0%, var(--teal-deep) 55%, #2f7f72 100%);
-    background-color: var(--teal-deep);
-  }
-  main { max-width: 460px; margin: 0 auto; padding: 44px 20px 40px; text-align: center; }
-
-  .brand img { width: 104px; height: auto; display: block; margin: 0 auto 18px; }
-  h1 {
-    font-family: 'Playfair Display', serif; font-style: italic; font-weight: 700;
-    font-size: 30px; line-height: 1.15; letter-spacing: 0.01em;
-  }
-  .tagline { margin: 10px auto 0; max-width: 320px; font-size: 15.5px; font-weight: 300; opacity: .92; }
-  .divider { margin: 22px auto 26px; width: 120px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
-
-  ul { list-style: none; display: grid; gap: 12px; }
-  .link {
-    display: block; text-align: left; text-decoration: none; color: var(--text-dark);
-    padding: 15px 20px; border-radius: 20px;
-    background: linear-gradient(180deg, rgba(255,250,240,0.98), rgba(253,243,226,0.95));
-    border: 1.5px solid var(--gold);
-    box-shadow: 0 10px 22px -14px rgba(0,0,0,0.55), inset 0 0 0 4px rgba(255,250,240,0.95), inset 0 0 0 5px rgba(232,112,60,0.35);
-    transition: transform .2s ease, box-shadow .2s ease;
-  }
-  .link:hover, .link:focus-visible { transform: translateY(-2px); box-shadow: 0 14px 26px -14px rgba(0,0,0,0.6), inset 0 0 0 4px rgba(255,250,240,0.95), inset 0 0 0 5px rgba(232,112,60,0.55); outline: none; }
-  .link .t { display: block; font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 700; color: var(--bark); line-height: 1.25; }
-  .link .s { display: block; margin-top: 2px; font-size: 14px; color: var(--text-mid); font-weight: 400; }
-  .link.main {
-    background: linear-gradient(135deg, #ffd27a, var(--gold) 55%, var(--coral));
-    border-color: #ffe3a6;
-    box-shadow: 0 12px 26px -12px rgba(0,0,0,0.6);
-  }
-  .link.main .t, .link.main .s { color: #0e3a38; }
-  .link.main .s { opacity: .85; }
-
-  .social { margin-top: 30px; display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; font-size: 14px; }
-  .social a { color: var(--warm-white); opacity: .9; text-underline-offset: 4px; }
-  .social a:hover { opacity: 1; }
-  .mail { margin-top: 14px; font-size: 13px; opacity: .75; }
-  .mail a { color: inherit; text-underline-offset: 3px; }
-  .foot { margin-top: 34px; font-family: 'Playfair Display', serif; font-style: italic; font-size: 16px; opacity: .85; }
-
-  @media (prefers-reduced-motion: reduce) { .link { transition: none; } .link:hover { transform: none; } }
+:root{--ink:#17100A;--cream:#F6EBDD;--paper:#FFFAF1;--gold:#F2B25F;--teal:#0A3B43}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--ink)}
+body{min-height:100vh;background:linear-gradient(180deg,var(--teal) 0%,var(--ink) 62%) var(--ink);color:var(--cream);font-family:'Josefin Sans',system-ui,sans-serif;line-height:1.4;-webkit-font-smoothing:antialiased}
+main{max-width:440px;margin:0 auto;padding:22px 20px 28px;text-align:center}
+.logo{display:block;width:80px;height:auto;margin:0 auto}
+h1{margin-top:12px;font-weight:300;font-style:italic;font-size:clamp(25px,7.4vw,32px);line-height:1.1;color:#fff7ea}
+.tagline{margin-top:6px;font-size:15px;font-weight:300;color:rgba(246,235,221,.88)}
+.arch{width:250px;height:178px;margin:16px auto 20px;border-radius:125px 125px 16px 16px;overflow:hidden;border:1px solid rgba(242,178,95,.7);padding:5px}
+.arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 36%;border-radius:120px 120px 11px 11px}
+ul{list-style:none;display:grid;gap:10px}
+.link{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;border-radius:999px;border:1px solid rgba(246,235,221,.45);color:var(--cream);text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.17em;text-transform:uppercase;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.link:hover,.link:focus-visible{transform:translateY(-2px);border-color:var(--gold);background:rgba(242,178,95,.12);outline:none}
+.link.main{background:var(--gold);border-color:var(--gold);color:#2a1a07}
+.link.main:hover,.link.main:focus-visible{background:#f7c47d;box-shadow:0 10px 30px rgba(242,178,95,.35)}
+.social{display:flex;justify-content:center;gap:34px;margin-top:20px}
+.social a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:none;font-weight:600;font-size:13px;letter-spacing:.22em;text-transform:uppercase;border-bottom:0}
+.social a:hover,.social a:focus-visible{text-decoration:underline;text-underline-offset:6px}
+.foot{margin-top:16px;font-weight:300;font-style:italic;font-size:18px;color:rgba(246,235,221,.8)}
+@media (prefers-reduced-motion:reduce){.link{transition:none}.link:hover{transform:none}}
 </style>
 </head>
 <body>
 <main>
-  <div class="brand"><img src="../assets/logo-flou-ed-blanco.svg" alt="Flou · Ecstatic Dance" width="768" height="881"></div>
+  <img class="logo" src="../assets/logo-flou-ed-blanco.svg" alt="Flou · Ecstatic Dance" width="768" height="881">
   <h1>Ecstatic Dance Mallorca</h1>
   <p class="tagline">Un espacio para bailar, sentir y conectar</p>
-  <div class="divider"></div>
+  <div class="arch"><img src="../assets/fotos/brazos.jpg" alt="Tres mujeres bailando con los brazos en alto en un FLOU"></div>
 
   <ul>
     <!-- Mismos enlaces y orden que la bio de @mariotoset. El de Entradas cambia con cada evento -->
-    <li><a class="link" href="https://chat.whatsapp.com/Hai5Ddr8bKoGeg4b7ib6Fi?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener"><span class="t">Grupo WhatsApp - FLOU</span></a></li>
-    <li><a class="link" href="https://www.floumallorca.com/"><span class="t">WEB</span></a></li>
-    <li><a class="link" href="https://maps.app.goo.gl/2XiogTmsKxBnZzs47" target="_blank" rel="noopener"><span class="t">Ubicación TANA Buñola</span></a></li>
-    <li><a class="link main" href="https://brainpas.com/flou/flou" target="_blank" rel="noopener"><span class="t">Entradas</span></a></li>
+    <li><a class="link" href="https://chat.whatsapp.com/Hai5Ddr8bKoGeg4b7ib6Fi?s=cl&amp;p=a&amp;ilr=1" target="_blank" rel="noopener">Grupo WhatsApp - FLOU</a></li>
+    <li><a class="link" href="https://www.floumallorca.com/">Web</a></li>
+    <li><a class="link" href="https://maps.app.goo.gl/2XiogTmsKxBnZzs47" target="_blank" rel="noopener">Ubicación TANA Buñola</a></li>
+    <li><a class="link main" href="https://brainpas.com/flou/flou" target="_blank" rel="noopener">Entradas</a></li>
   </ul>
+
+  <nav class="social" aria-label="Redes sociales">
+    <a href="https://www.instagram.com/floumallorca/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.facebook.com/floumallorca" target="_blank" rel="noopener">Facebook</a>
+  </nav>
 
   <p class="foot">Baila libre</p>
 </main>
