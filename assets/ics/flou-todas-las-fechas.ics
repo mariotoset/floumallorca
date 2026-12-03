@@ -36,33 +36,44 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219@floumallorca.com
-SEQUENCE:4
+SEQUENCE:5
 DTSTAMP:20261108T190000Z
 DTSTART:20261219T093000Z
 DTEND:20261219T183000Z
 SUMMARY:💥 FLOU · Ecstatic Dance Mallorca
 LOCATION:TANA Mallorca BioHub\, Carretera S'Esglaieta Santa Maria km 1.3\, 
  07110 Buñola\, Mallorca
-DESCRIPTION:Mañana: Ecstatic Dance con Cactus (@mariotoset)\nTarde: Ecstat
- ic Dance con Eber (@ebermunoz_)\nTarde: Carlos Marcús y Jesús Jota\nEntr
- adas: https://brainpas.com/flou/flou\nMás info: https://www.floumallorca.
- com
+DESCRIPTION:10:30 Abrimos puertas\n11:00 Yoga con Lau (@yogaconlau)\n12:15 
+ Círculo de apertura\n12:30 Ecstatic Dance con Cactus (@mariotoset)\n14:30
+  Descanso y comida con Beldi - Habibi Food\n14:30 Taller de acroyoga y cir
+ co para niños\n15:30 Medicina del cacao y cantos del corazón con Carlos 
+ Marcús y Jesús Jota\n17:00 Ecstatic Dance en Menorca con Eber (@ebermuno
+ z_)\n19:00 Cantos medicina con Eber\, Teresia\, Irene y Carlos Marcús. In
+ tegración y cierre\n19:30 Fin\nEntradas: https://brainpas.com/flou/flou\n
+ Más info: https://www.floumallorca.com
 URL:https://www.floumallorca.com
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101@floumallorca.com
-SEQUENCE:5
+SEQUENCE:6
 DTSTAMP:20261108T190000Z
 DTSTART:20270101T100000Z
 DTEND:20270101T183000Z
-SUMMARY:💥 FLOU · Ecstatic Dance Mallorca
+SUMMARY:💥 FELIZ AÑO FLOU · Ecstatic Dance Mallorca
 LOCATION:TANA Mallorca BioHub\, Carretera S'Esglaieta Santa Maria km 1.3\, 
  07110 Buñola\, Mallorca
-DESCRIPTION:Artista invitado: DJ Gnomius (@subagh13 https://www.instagram.c
- om/subagh13/)\n11:00 – 19:30\nPrograma y entradas próximamente.\nMás i
- nfo: https://www.floumallorca.com
+DESCRIPTION:FELIZ AÑO FLOU\n11:00 Abrimos puertas\n11:15 Círculo de apert
+ ura\n11:30 Despertar el FLOU\, con Asia (@inner_soul_alchemy)\, con toma d
+ e cacao ceremonial y cantos con Carlos Marcús\n12:00 Ecstatic Dance con C
+ actus (@mariotoset)\n14:00 Descanso y comida con Beldi - Habibi Food\n14:0
+ 0 Taller de acroyoga y circo para niños\n15:30 Medicina del cacao y canto
+ s del corazón con Carlos Marcús y Jesús Jota\n16:30 Despertar el FLOU\,
+  con Asia\n17:00 Ecstatic Dance con DJ Gnomius (@subagh13)\n19:00 Baño de
+  sonido con Carlos Marcús y Subagh. Integración y cierre\n19:30 Fin\nEnt
+ radas: https://brainpas.com/flou/flou-feliz-ano-ecstatic-dance-mallorca\nM
+ ás info: https://www.floumallorca.com
 URL:https://www.floumallorca.com
 STATUS:CONFIRMED
 TRANSP:OPAQUE
