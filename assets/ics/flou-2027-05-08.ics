@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FLOU//Ecstatic Dance Mallorca//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FLOU 2027-05-08
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:20270508@floumallorca.com
+SEQUENCE:0
+DTSTAMP:20261108T190000Z
+DTSTART:20270508T083000Z
+DTEND:20270508T173000Z
+SUMMARY:💥 FLOU · Ecstatic Dance Mallorca
+LOCATION:TANA Mallorca BioHub\, Carretera S'Esglaieta Santa Maria km 1.3\, 
+ 07110 Buñola\, Mallorca
+DESCRIPTION:10:30 – 19:30\nPrograma y entradas próximamente.\nMás info:
+  https://www.floumallorca.com
+URL:https://www.floumallorca.com
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
