@@ -23,22 +23,22 @@
       "permanent": true
     },
     {
-      "source": "/19-diciembre-2026-ecstatic-dance-mallorca/:rest*",
-      "destination": "/1-enero-2027-ecstatic-dance-mallorca/",
-      "permanent": true
-    },
-    {
       "source": "/19-diciembre-2026-ecstatic-dance-mallorca",
       "destination": "/1-enero-2027-ecstatic-dance-mallorca/",
       "permanent": true
     },
     {
-      "source": "/en/19-december-2026-ecstatic-dance-mallorca/:rest*",
+      "source": "/en/19-december-2026-ecstatic-dance-mallorca",
       "destination": "/en/1-january-2027-ecstatic-dance-mallorca/",
       "permanent": true
     },
     {
-      "source": "/en/19-december-2026-ecstatic-dance-mallorca",
+      "source": "/19-diciembre-2026-ecstatic-dance-mallorca/",
+      "destination": "/1-enero-2027-ecstatic-dance-mallorca/",
+      "permanent": true
+    },
+    {
+      "source": "/en/19-december-2026-ecstatic-dance-mallorca/",
       "destination": "/en/1-january-2027-ecstatic-dance-mallorca/",
       "permanent": true
     },
