@@ -521,6 +521,11 @@ a{color:inherit}
 .mosaic figure.round{border-radius:999px 999px 22px 22px}
 .mosaic img{width:100%;height:auto;transition:transform .9s ease}
 .mosaic figure:hover img{transform:scale(1.045)}
+.duo{display:grid;grid-template-columns:1fr 1.35fr;gap:18px;align-items:center;margin-top:0}
+.duo figure{margin:0;overflow:hidden;border-radius:22px;background:var(--sand)}
+.duo img{width:100%;height:auto;display:block;transition:transform .9s ease}
+.duo figure:hover img{transform:scale(1.045)}
+@media (max-width:640px){.duo{grid-template-columns:1fr;gap:10px}}
 
 /* PROGRAMA */
 .prog{background:radial-gradient(900px 500px at 8% 0%,rgba(123,63,148,.42),rgba(123,63,148,0) 70%),radial-gradient(700px 480px at 100% 100%,rgba(234,123,98,.20),rgba(234,123,98,0) 70%),var(--ink);padding:120px 0 120px;position:relative}
@@ -772,6 +777,9 @@ details[open] > summary.faq-q .pm{transform:rotate(45deg)}
         <figure class="round"><img width="932" height="1400" src="/assets/fotos/musicos-vertical.webp" alt="Carlos Marcús and Jesús Jota with keyboard and guitar" loading="lazy"></figure>
         <figure><img width="931" height="1400" src="/assets/fotos/cacao-tazas.webp" alt="Cups of ceremonial cacao" loading="lazy"></figure>
         <figure><img width="1080" height="1500" src="/assets/fotos/abrazo-reel.webp" alt="Two people hugging in the light under the drapes" loading="lazy"></figure>
+      </div>
+      <div class="duo">
+        <figure><img width="1197" height="1800" src="/assets/fotos/cactus-pinchando.webp" alt="Cactus DJing and smiling with open arms" loading="lazy"></figure>
         <figure><img width="1400" height="747" src="/assets/fotos/burbujas-pistola.webp" alt="Dancing among bubbles on the dance floor" loading="lazy"></figure>
       </div>
     </div>
