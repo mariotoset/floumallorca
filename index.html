@@ -507,12 +507,15 @@ a{color:inherit}
 .feats li{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid rgba(32,24,12,.22);font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;font-size:clamp(17px,2vw,24px);letter-spacing:.16em;text-transform:uppercase;color:#20180C}
 .feats li.wide{grid-column:1/-1}
 .feats li span{color:#c98a2e;font-size:.62em;letter-spacing:0}
-.mosaic{column-count:3;column-gap:18px;margin-top:70px}
-.mosaic figure{margin:0 0 18px;break-inside:avoid;overflow:hidden;border-radius:22px;background:var(--sand)}
+.mosaic{display:flex;gap:18px;align-items:stretch;margin:70px 0 18px}
+.mosaic .col{flex:1;min-width:0;display:flex;flex-direction:column;gap:18px}
+.mosaic figure{position:relative;aspect-ratio:1/var(--r);flex:var(--r) 1 auto}
+.mosaic img{position:absolute;inset:0;height:100%;object-fit:cover}
+.mosaic figure{margin:0;overflow:hidden;border-radius:22px;background:var(--sand)}
 .mosaic figure.round{border-radius:999px 999px 22px 22px}
-.mosaic img{width:100%;height:auto;transition:transform .9s ease}
+.mosaic img{width:100%;transition:transform .9s ease}
 .mosaic figure:hover img{transform:scale(1.045)}
-.duo{display:grid;grid-template-columns:1fr 1.35fr;gap:18px;align-items:center;margin-top:0}
+.duo{display:grid;grid-template-columns:1fr 1.35fr;gap:18px;align-items:center}
 .duo figure{margin:0;overflow:hidden;border-radius:22px;background:var(--sand)}
 .duo img{width:100%;height:auto;display:block;transition:transform .9s ease}
 .duo figure:hover img{transform:scale(1.045)}
@@ -631,7 +634,10 @@ a{color:inherit}
   .prog-side{position:static;grid-template-columns:1fr 1fr}
   .tix-in{grid-template-columns:minmax(0,1fr)}
   .date-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .mosaic{column-count:2}
+  .mosaic{display:block;column-count:2}
+  .mosaic .col{display:contents}
+  .mosaic figure{aspect-ratio:auto;position:static;margin-bottom:10px;break-inside:avoid}
+  .mosaic img{position:static;height:auto}
   .pillars{grid-template-columns:minmax(0,1fr)}
   .perks{grid-template-columns:minmax(0,1fr)}
 }
@@ -650,8 +656,8 @@ a{color:inherit}
   .tl .dot{margin-left:5px}
   .rule-list{grid-template-columns:minmax(0,1fr)}
   .date-grid{grid-template-columns:minmax(0,1fr)}
-  .mosaic{column-gap:10px}
-  .mosaic figure{margin-bottom:10px}
+  .mosaic{column-gap:10px;margin-bottom:10px}
+
   .prog-side{grid-template-columns:minmax(0,1fr)}
   .exp,.prog,.rules,.tix,.dates,.faq{padding-top:80px;padding-bottom:80px}
 }
@@ -756,18 +762,24 @@ details[open] > summary.faq-q .pm{transform:rotate(45deg)}
       </ul>
 
       <div class="mosaic">
-        <figure><img width="1100" height="1653" src="assets/fotos/baile-1ene.webp" alt="Gente bailando en la pista de un FLOU entre telas blancas" loading="lazy"></figure>
-        <figure><img width="1400" height="931" src="assets/fotos/pista.webp" alt="Pista llena de gente bailando sobre alfombras" loading="lazy"></figure>
-        <figure><img width="1400" height="932" src="assets/fotos/abrazo.webp" alt="Abrazo con las manos en los hombros" loading="lazy"></figure>
-        <figure><img width="1400" height="931" src="assets/fotos/acroyoga.webp" alt="Acroyoga y familias en el invernadero" loading="lazy"></figure>
-        <figure class="round"><img width="931" height="1400" src="assets/fotos/manos.webp" alt="Manos unidas" loading="lazy"></figure>
-        <figure><img width="932" height="1400" src="assets/fotos/incienso.webp" alt="Una mano sostiene un incensario con humo" loading="lazy"></figure>
-        <figure><img width="1400" height="931" src="assets/fotos/harmonio.webp" alt="Cantos con harmonio y guitarra" loading="lazy"></figure>
-        <figure><img width="932" height="1400" src="assets/fotos/noche-bailarina.webp" alt="Mujer bailando de noche bajo las luces cálidas de la carpa" loading="lazy"></figure>
-        <figure><img width="1400" height="931" src="assets/fotos/ceremonia.webp" alt="Ceremonia de cacao con música en vivo" loading="lazy"></figure>
-        <figure class="round"><img width="932" height="1400" src="assets/fotos/musicos-vertical.webp" alt="Carlos Marcús y Jesús Jota con teclado y guitarra" loading="lazy"></figure>
-        <figure><img width="931" height="1400" src="assets/fotos/cacao-tazas.webp" alt="Tazas de cacao ceremonial" loading="lazy"></figure>
-        <figure><img width="1080" height="1500" src="assets/fotos/abrazo-reel.webp" alt="Dos personas se abrazan con luz entre las telas" loading="lazy"></figure>
+        <div class="col">
+          <figure style="--r:1.503"><img width="1100" height="1653" src="assets/fotos/baile-1ene.webp" alt="Gente bailando en la pista de un FLOU entre telas blancas" loading="lazy"></figure>
+          <figure style="--r:1.504" class="round"><img width="931" height="1400" src="assets/fotos/manos.webp" alt="Manos unidas" loading="lazy"></figure>
+          <figure style="--r:1.502"><img width="932" height="1400" src="assets/fotos/incienso.webp" alt="Una mano sostiene un incensario con humo" loading="lazy"></figure>
+        </div>
+        <div class="col">
+          <figure style="--r:0.665"><img width="1400" height="931" src="assets/fotos/pista.webp" alt="Pista llena de gente bailando sobre alfombras" loading="lazy"></figure>
+          <figure style="--r:0.666"><img width="1400" height="932" src="assets/fotos/abrazo.webp" alt="Abrazo con las manos en los hombros" loading="lazy"></figure>
+          <figure style="--r:0.665"><img width="1400" height="931" src="assets/fotos/acroyoga.webp" alt="Acroyoga y familias en el invernadero" loading="lazy"></figure>
+          <figure style="--r:0.665"><img width="1400" height="931" src="assets/fotos/harmonio.webp" alt="Cantos con harmonio y guitarra" loading="lazy"></figure>
+          <figure style="--r:0.665"><img width="1400" height="931" src="assets/fotos/ceremonia.webp" alt="Ceremonia de cacao con música en vivo" loading="lazy"></figure>
+          <figure style="--r:1.389"><img width="1080" height="1500" src="assets/fotos/abrazo-reel.webp" alt="Dos personas se abrazan con luz entre las telas" loading="lazy"></figure>
+        </div>
+        <div class="col">
+          <figure style="--r:1.502"><img width="932" height="1400" src="assets/fotos/noche-bailarina.webp" alt="Mujer bailando de noche bajo las luces cálidas de la carpa" loading="lazy"></figure>
+          <figure style="--r:1.502" class="round"><img width="932" height="1400" src="assets/fotos/musicos-vertical.webp" alt="Carlos Marcús y Jesús Jota con teclado y guitarra" loading="lazy"></figure>
+          <figure style="--r:1.504"><img width="931" height="1400" src="assets/fotos/cacao-tazas.webp" alt="Tazas de cacao ceremonial" loading="lazy"></figure>
+        </div>
       </div>
       <div class="duo">
         <figure><img width="1197" height="1800" src="assets/fotos/cactus-pinchando.webp" alt="Cactus pinchando y sonriendo con los brazos abiertos" loading="lazy"></figure>
